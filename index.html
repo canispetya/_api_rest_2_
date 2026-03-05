@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Películas Studio Ghibli - API REST</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <!-- Fondo decorativo -->
+  <div class="background-decoration"></div>
+  
+  <main class="container">
+    <!-- Encabezado -->
+    <header class="header">
+      <div class="header-content">
+        <h1>🎬 Películas del Studio Ghibli</h1>
+        <p class="subtitle">Explora el universo mágico del estudio con esta herramienta de búsqueda</p>
+      </div>
+    </header>
+
+    <!-- Sección de controles -->
+    <section class="card card-actions">
+      <h2>📚 Opciones de búsqueda</h2>
+      <p class="description">Selecciona cómo visualizar la información de las películas</p>
+
+      <div class="buttons-grid">
+        <button id="btnTitulosDirectores" class="btn btn-primary" title="Ver todas las películas con sus directores">
+          👤 Directores
+        </button>
+        <button id="btnTitulosAnio" class="btn btn-primary" title="Ver películas ordenadas por año de estreno">
+          📅 Años
+        </button>
+        <button id="btnFiltrarAnio" class="btn btn-primary" title="Buscar películas de un año específico">
+          🔍 Filtrar por Año
+        </button>
+        <button id="btnTitulosDescripcion" class="btn btn-primary" title="Ver sinopsis y descripciones">
+          📖 Descripciones
+        </button>
+        <button id="btnListarIds" class="btn btn-primary" title="Ver IDs únicos de las películas">
+          🔢 IDs
+        </button>
+        <button id="btnLimpiar" class="btn btn-secondary" title="Limpiar la salida actual">
+          🗑️ Limpiar
+        </button>
+      </div>
+
+      <div class="status">
+        <span id="status">⏳ Estado: esperando acción…</span>
+      </div>
+    </section>
+
+    <!-- Sección de salida -->
+    <section class="card card-output">
+      <h2>✨ Resultado</h2>
+      <p class="output-hint">Abre la consola (F12 → Console) para ver tablas detalladas</p>
+      <pre id="salida" class="output">Presiona un botón para comenzar…</pre>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Consumo de API REST con async/await • Clase GhibliAPI</p>
+    </footer>
+  </main>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
